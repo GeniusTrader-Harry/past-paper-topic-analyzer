@@ -1,0 +1,21 @@
+# Past papers (copyrighted — do not commit)
+Papers/
+*.pdf
+
+# Extracted text and parsed JSON (regenerable)
+extracted/
+*.json
+
+# Generated deliverables
+*.xlsx
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
